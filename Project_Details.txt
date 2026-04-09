@@ -1,0 +1,19 @@
+Notes Format:
+// Objectives:
+The objective of this program is to make tetris within C++, only by using the command line.
+
+Project 2 - Tetris Game:
+Source Video: https://youtu.be/8OK8_tHeCIA?si=cO1M5bz8gvgfaTCy
+
+// Notes:
+
+// Problems:
+
+// Solutions:
+
+
+== AFTER PROJECT COMPLETION ==
+// Improvements:
+
+
+// Needs Improvements:
